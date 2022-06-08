@@ -1,3 +1,4 @@
+
 **Propósito de la Guía Scrum**
 
 Desarrollamos Scrum a principios de la década de 1990. Escribimos la primera versión de la Guía Scrum
@@ -23,6 +24,9 @@ usos de Scrum. Tales tácticas para usar dentro del marco de trabajo Scrum varí
 describen en otra parte.
 
 Ken Schwaber y Jeff Sutherland, Noviembre de 2020
+
+***
+
 
 **Definición de Scrum**
 
