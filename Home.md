@@ -1,6 +1,7 @@
 
 **Propósito de la Guía Scrum**
 
+
 Desarrollamos Scrum a principios de la década de 1990. Escribimos la primera versión de la Guía Scrum
 en 2010 para ayudar a las personas de todo el mundo a comprender Scrum. Hemos desarrollado la Guía
 desde entonces a través de pequeñas actualizaciones funcionales. Juntos, la respaldamos.
@@ -50,6 +51,8 @@ En este marco de trabajo pueden emplearse varios procesos, técnicas y métodos.
 prácticas existentes o las hace innecesarias. Scrum hace visible la eficacia relativa de las técnicas
 actuales de gestión, entorno y trabajo, de modo que se puedan realizar mejoras.
 
+***
+
 **Teoría de Scrum**
 
 Scrum se basa en el empirismo y el pensamiento Lean. El empirismo afirma que el conocimiento
@@ -68,7 +71,6 @@ Transparencia
 
 El proceso y el trabajo emergentes deben ser visibles tanto para quienes realizan el trabajo como para
 quienes lo reciben. Con Scrum, las decisiones importantes se basan en el estado percibido de sus tres
-4
 artefactos formales. Los artefactos que tienen poca transparencia pueden llevar a decisiones que
 disminuyan el valor y aumenten el riesgo.
 
